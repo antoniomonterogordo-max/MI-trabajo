@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedido>
+    <destinatario>Juan Ramírez Sánchez</destinatario>
+    <articulo>Bicicleta A2023</articulo>
+    <direccion_entrega>Calle Barco 4, tercer piso, letra A</direccion_entrega>
+    <fecha_entrega>2019-09-30</fecha_entrega>
+</pedido>

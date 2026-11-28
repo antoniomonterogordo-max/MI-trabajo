@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  font-size: 1.6em;
+}
+
+h2,
+h3 {
+  margin: 14px 0 6px;
+}
+
+img {
+  width: 20px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.archivo {
+  margin: 4px 0 4px 30px;
+  font-size: 0.9em;
+  line-height: 1.8;
+}
+
+hr {
+  margin: 20px 0;
+}

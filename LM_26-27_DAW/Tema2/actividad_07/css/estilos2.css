@@ -1,0 +1,13 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 20px; }
+
+    table.externa { border: 1px solid #aaa; border-spacing: 4px; width: 480px; }
+    table.externa > tbody > tr > td { background-color: #ccffff; padding: 6px; }
+    td.texto { font-size: 16px; }
+    td.logo { text-align: center; width: 110px; }
+    td.logo img { width: 60px; height: 60px; }
+
+    table.media { border: 2px solid #000; border-spacing: 4px; width: 100%; }
+    table.media td { background-color: #ccffff; border: 1px solid #000; padding: 6px; height: 40px; }
+
+    table.interna { border: 1px solid #000; border-spacing: 3px; width: 100%; }
+    table.interna td { background-color: #00ffff; border: 1px solid #000; height: 18px; }

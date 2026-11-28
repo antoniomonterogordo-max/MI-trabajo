@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio práctico con Tablas</title>
+    <link rel="stylesheet" href="./css/estilos3.css">
+</head>
+<body>
+    <h1>Ejercicios practicos con tabla</h1>
+    <table>
+            <tr>
+        <td></td>
+        <td colspan="3"><img src="./images/Mini_reproductor.png" alt="iPod nano"></td>
+        <td colspan="2"><img src="./images/Reproductor.png" alt="iPod classic"></td>
+        </tr>
+
+        <tr id="capacidad">
+        <th class="cab">Capacidad</th>
+        <td class="gb">2GB</td>
+        <td class="gb">4GB</td>
+        <td class="gb">8GB</td>
+        <td class="gb">32GB</td>
+        <td class="gb">2GB</td>
+        </tr>
+
+        <tr id="colores">
+        <th class="cab">Colores</th>
+        <td>Blanco</td>
+        <td>
+            <ul>
+            <li>Negro</li>
+            <li>Rosa</li>
+            <li>Dorado</li>
+            </ul>
+        </td>
+        <td>Negro</td>
+        <td colspan="2">
+            <ul>
+            <li>Negro</li>
+            <li>Blanco</li>
+            </ul>
+        </td>
+        </tr>
+
+        <tr>
+        <th class="cab">Pantalla</th>
+        <td colspan="3">3 pulgadas</td>
+        <td colspan="2">7 pulgadas</td>
+        </tr>
+
+        <tr>
+        <th class="cab" rowspan="2">Tiempo de Carga</th>
+        <td colspan="3" rowspan="2">1 hora</td>
+        <td colspan="2" id="cinco-horas">5 horas</td>
+        </tr>
+        <tr>
+        <td colspan="2">30 minutos para 75%</td>
+        </tr>
+    </table>
+</body>
+</html>

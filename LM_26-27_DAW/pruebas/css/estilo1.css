@@ -1,0 +1,17 @@
+.encima {
+    text-decoration-line: overline;
+}
+
+.tachado {
+    text-decoration-line: line-through;
+}
+
+.subrayado {
+    text-decoration-line: underline;
+}
+
+.especial {
+    text-decoration:  red;
+    text-decoration-line: underline;
+    text-decoration-line: dashed;
+}

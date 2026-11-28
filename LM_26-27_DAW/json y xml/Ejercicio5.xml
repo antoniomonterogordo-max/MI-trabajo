@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<agenda>
+    <persona>
+        <nombre>Juan</nombre>
+        <apellidos>Pérez Gómez</apellidos>
+        <telefonos>
+            <telefono>600111222</telefono>
+            <telefono>910000000</telefono>
+        </telefonos>
+        <direccion>Calle Mayor 12, Madrid</direccion>
+        <email>juan.perez@email.com</email>
+    </persona>
+    <persona>
+        <nombre>Maria</nombre>
+        <apellidos>López García</apellidos>
+        <telefonos>
+            <telefono>655333444</telefono>
+            <telefono>930000000</telefono>
+        </telefonos>
+        <direccion>Avenida Diagonal 45, Barcelona</direccion>
+        <email>maria.lopez@email.com</email>
+    </persona>
+    <persona>
+        <nombre>Carlos</nombre>
+        <apellidos>Sánchez Ruiz</apellidos>
+        <telefonos>
+            <telefono>688555666</telefono>
+            <telefono>950000000</telefono>
+        </telefonos>
+        <direccion>Calle Larios 5, Málaga</direccion>
+        <email>carlos.sanchez@email.com</email>
+    </persona>
+</agenda>

@@ -1,0 +1,37 @@
+Ejercicio 8
+PowerShell
+python Python.py
+node Javascript.js
+node --experimental-strip-types Typescript.ts
+g++ C++.cpp -o C++.exe; .\C++.exe
+
+
+Ejercicio 13
+python Python.py
+ruby Ruby.rb
+rustc Rust.rs; .\Rust.exe
+go run Go.go
+
+
+Ejercicio 26
+python Python.py
+go run Go.go
+gcc C.c -o C.exe; .\C.exe
+cobc -x Cobol.cob; .\Cobol.exe
+
+
+Ejercicio 32
+.\venv\Scripts\Activate.ps1
+python Python.py
+node --experimental-strip-types Typescript.ts
+g++ C++.cpp -o C++.exe; .\C++.exe
+ruby Ruby.rb
+
+
+Ejercicio 39
+
+.\venv\Scripts\Activate.ps1
+python Python.py
+node --experimental-strip-types Typescript.ts
+rustc Rust.rs; .\Rust.exe
+cobc -x Cobol.cob; .\Cobol.exe

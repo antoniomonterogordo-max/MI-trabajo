@@ -1,0 +1,8 @@
+{
+  "pedido": {
+    "destinatario": "Juan Ramírez Sánchez",
+    "articulo": "Bicicleta A2023",
+    "direccion_entrega": "Calle Barco 4, tercer piso, letra A",
+    "fecha_entrega": "2019-09-30"
+  }
+}

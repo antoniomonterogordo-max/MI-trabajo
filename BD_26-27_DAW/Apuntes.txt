@@ -1,0 +1,12 @@
+¿Elegirías una base de datos centralizada o distribuida?
+Elegiría una base de datos distribuida
+Explica 3 razones para justificar tu elección.
+Rapidez: Consultas más rápidas al acceder a datos locales en cada sede.   
+Fiabilidad: Si una sede falla, las otras dos siguen funcionando.   
+Rendimiento: Reparte la carga de trabajo entre las tres sedes.
+Indica una ventaja de tu elección.
+Alta disponibilidad: La empresa no se detiene si se cae un servidor.
+Indica un inconveniente.
+Mayor complejidad: Es más difícil coordinar y mantener sincronizados los datos entre sedes.
+¿Qué podría ocurrir si el servidor donde está toda la información deja de funcionar? 
+Bloqueo total: En un sistema centralizado, las tres sedes quedarían completamente inactivas sin poder consultar ni modificar datos hasta recuperar el servidor.

@@ -1,0 +1,25 @@
+{
+  "agenda": [
+    {
+      "nombre": "Sayo",
+      "apellidos": "Albondón Gómez",
+      "telefonos": ["475829474", "4729926108"],
+      "direccion": "Puerta del Sol, Madrid",
+      "email": "Sayo.perez@email.com"
+    },
+    {
+      "nombre": "Juan",
+      "apellidos": "López Terrera",
+      "telefonos": ["655333444", "374281930"],
+      "direccion": "Calle laberint, Barcelona",
+      "email": "juan.lopez@email.com"
+    },
+    {
+      "nombre": "Carlos",
+      "apellidos": "Jimenez Heredia",
+      "telefonos": ["578555666", "953537900"],
+      "direccion": "Calle Pajaritos, Sevilla",
+      "email": "carlos.sanchez@email.com"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.negritah2 {
+    text-decoration-line: overline;
+}
+
+.negritah1{
+    text-decoration: solid;
+    text-decoration-line: underline;
+    
+}
+.Guitarraelectrica {
+    text-decoration: capitalize;
+    font-weight: bold;
+}
+.Guitarradescripcion {
+    text-indent: 30px;
+    letter-spacing: 2px;
+}
+.Bateriaelectrica {
+    font-variant: small-caps;
+    font-weight: bolder;
+}

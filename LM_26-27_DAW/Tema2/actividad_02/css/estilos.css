@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&display=swap');
+
+
+.parrafo1 {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  width: 500px;
+  text-align: justify;
+  border-style: dotted solid dotted solid;   
+  border-width: 3px;
+  border-color: black blue black blue;
+  line-height: 1.7;
+  padding: 20px;
+
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-style: italic;
+  font-variant: small-caps;
+  letter-spacing: 1px;
+  word-spacing: 3px;
+  text-transform: none;
+}
+
+
+.p1-span {
+  font-family: 'Pacifico', cursive;
+}
+
+
+.parrafo2 {
+  background-color: #99ddff;  
+  color: darkblue;
+  width: 75%;
+  text-align: right;
+  border-style: dashed;
+  border-width: 10px;
+  border-color: yellow brown black pink;     
+  margin: 60px;
+
+
+  font: italic small-caps bold 16px/25px Verdana, Arial, sans-serif;
+}
+
+.p2-span {
+  font-size: 28px;
+}
+
+.parrafo3 {
+  background-color: lightgray;
+  color: black;
+  font-style: italic;
+  text-align: center;
+  border-style: groove;          
+  border-width: 8px;
+  border-color: black;
+  margin: 20px;
+  padding: 15px;
+  font-family: Arial, Helvetica, sans-serif;   
+}
+
+
+.p3-span {
+  background-color: yellow;
+}
+
+.parrafo4 {
+  background-color: dimgray;
+  color: white;
+  font-weight: bold;
+  text-align: justify;
+  border: 2px solid black;
+  border-radius: 25px 10px;      
+  padding: 20px;
+  font-family: 'Lobster', cursive;   
+}
+
+
+.p4-span {
+  color: gold;
+}

@@ -1,0 +1,43 @@
+body {
+  background-color: lightblue;
+  background-image: url("../images/luisin_amaterasu-halloween-10541885_1920.png");  
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  color: black;
+}
+
+nav ul { list-style: none; padding: 0; text-align: center; }
+
+.cabecera {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+header { text-align: center; }
+
+.atardecer {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+.escudo {
+  float: right;
+  margin: 0 0 10px 20px;
+  width: 150px;
+  text-align: center;
+}
+
+.escudo img { width: 100%; }

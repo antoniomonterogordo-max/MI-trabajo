@@ -1,0 +1,40 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 70px 20px 40px; color: #222; }
+
+.menu-superior { position: fixed; top: 0; left: 0; right: 0; background: #2c3e50; z-index: 10; }
+.menu-superior ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; }
+.menu-superior a { display: block; padding: 16px 22px; color: #fff; text-decoration: none; }
+.menu-superior a:hover { background: #1abc9c; }
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+
+h1, h2 { text-align: center; }
+section { max-width: 900px; margin: 0 auto 50px; }
+
+.cuadros { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: flex-start; }
+.caja { border: 2px solid; padding: 12px 20px; }
+.turquesa { border-color: #1abc9c; }
+.naranja { border-color: #e2603a; }
+.amarillo { border-color: #d4a900; }
+.morado { border-color: #8e5cc9; }
+
+.l1 { list-style-type: lower-roman; }
+.l1 > li > ol { list-style-type: lower-alpha; }
+.l1 > li > ul { list-style-type: disc; }
+
+dt { margin-top: 8px; }
+dd { margin-left: 30px; }
+
+.az { list-style-type: square; }
+.az ul { list-style-type: circle; }
+.az ol { list-style-type: decimal; }
+.az ul ul { list-style-type: square; }
+
+.sin-grafico { list-style: none; }
+.circulos { list-style-type: circle; }
+.cuadrados { list-style-type: square; }
+.romanos { list-style-type: lower-roman; }
+
+.redes { width: 260px; margin: 20px auto; border: 1px solid #3d8bd8; list-style: none; padding: 0; }
+.redes li a { display: flex; align-items: center; gap: 24px; padding: 14px 22px;
+              color: #333; text-decoration: none; }
+.redes li a:hover { background: #ebebeb; }
+.redes i { width: 24px; text-align: center; font-size: 18px; color: #555; }

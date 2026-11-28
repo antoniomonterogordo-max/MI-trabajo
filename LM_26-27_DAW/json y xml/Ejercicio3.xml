@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<agenda>
+    <contacto>
+        <nombre>AlumnoLM</nombre>
+        <ciudad cp="29000">Málaga</ciudad>
+        <telefono n="555985421" />
+        <email>prueba@pruebas.com</email>
+        <casado v="no" />
+    </contacto>
+</agenda>

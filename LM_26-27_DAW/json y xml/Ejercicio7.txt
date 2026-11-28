@@ -1,0 +1,14 @@
+ACTIVIDAD 7
+¿Está bien formado?
+Sí, está bien formado. Cumple con todas las reglas sintácticas del estándar XML: tiene un elemento raíz único, todas las etiquetas abren y cierran en el orden correcto, los nombres respetan las mayúsculas y minúsculas.
+
+¿Crees que es válido? ¿Por qué?
+No podemos decir si es válido o no con solo este documento. La validez de un XML no depende únicamente de la sintaxis, sino de si el documento cumple con las reglas definidas en un esquema externo.
+
+Además, si existiera un DTD/XSD, podría marcarse como no válido debido a la inconsistencia en los elementos hijo: el primer <hijo> contiene <apellido> (singular), mientras que el segundo contiene <apellidos> (plural).
+
+¿Cómo podríamos saberlo?
+
+Comprobando si el documento XML incluye una declaración de DTD (<!DOCTYPE …>) o una referencia a un archivo de esquema XML Schema .
+
+Pasando el documento XML junto con su archivo de validación (DTD o XSD) a través de un validador XML (en un IDE como Eclipse/VS Code, o mediante herramientas en línea/procesadores XML como xmllint).
