@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="RestauranteLib">
+    <CLASSES>
+      <root url="file://$USER_HOME$/Downloads/RestauranteLib" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$USER_HOME$/Downloads/RestauranteLib" recursive="false" />
+  </library>
+</component>
