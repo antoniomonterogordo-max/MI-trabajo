@@ -33,7 +33,6 @@ if descuento > 40:
 
 precio = precio - (precio * descuento / 100)
 
-# CORREGIDO: se eliminó el bloque final que restaba 1 o 2 € extra (no figuraba en el enunciado)
 
 if precio < 2:
     precio = 2

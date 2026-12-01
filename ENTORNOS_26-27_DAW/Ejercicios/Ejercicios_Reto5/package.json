@@ -1,0 +1,16 @@
+{
+  "name": "ejercicios_reto5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Programa_1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}

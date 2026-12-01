@@ -23,8 +23,7 @@ func main() {
 
 	resultado := ""
 
-	// CORREGIDO: estructura if / else if / else para que "nulo" no se sobrescriba
-	// y texto con tilde: "Lanzamiento inválido"
+
 	if !correcto {
 		resultado = "Lanzamiento inválido"
 	} else if falta {
@@ -43,7 +42,6 @@ func main() {
 
 	fmt.Println(resultado)
 
-	// CORREGIDO: los mensajes adicionales solo salen si el lanzamiento es válido y sin falta
 	valido := correcto && !falta
 
 	if valido && distancia > 35 && velocidad > 100 {

@@ -38,7 +38,6 @@ int main()
         }
     }
 
-    // CORREGIDO: era "miembro = 1" (asignación); ahora es una comparación
     if (miembro == 1)
     {
         descuento = descuento + 10;
@@ -66,7 +65,6 @@ int main()
         precioFinal = 100;
     }
 
-    // CORREGIDO: se eliminó el bloque "noches > 10 && miembro == 1 -> precioFinal - 20" (no figuraba en el enunciado)
 
     cout << "Precio final: " << precioFinal << " euros" << endl;
 
