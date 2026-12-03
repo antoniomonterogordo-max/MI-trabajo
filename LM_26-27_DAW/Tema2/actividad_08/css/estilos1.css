@@ -1,0 +1,215 @@
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 400;
+  src:
+    local("Open Sans"),
+    url("../fonts/opensans.woff2") format("woff2"),
+    url("../fonts/opensans.woff") format("woff"),
+    url("../fonts/opensans.ttf") format("truetype");
+}
+
+:root {
+  --fondo-pagina: #2f3245;
+  --fondo-form: #272a3b;
+  --color-texto: #ffffff;
+  --color-texto-suave: #c9ccd8;
+  --color-campo: #ffffff;
+  --color-texto-campo: #333333;
+  --color-avatar: #e2e2e2;
+  --color-acento: #f6b845;
+  --color-acento-oscuro: #e89a1a;
+  --color-borde: #4a4f66;
+}
+
+body {
+  background-color: var(--fondo-pagina);
+  color: var(--color-texto);
+  font-family: "Open Sans", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 150px 0 80px 0;
+}
+
+
+
+#login fieldset {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 270px;
+  margin: 0 auto 80px auto;
+  padding: 0;
+  border: none;
+}
+
+#login .der {
+  order: -1;
+  margin-bottom: 47px;
+}
+
+#login .avatar {
+  width: 125px;
+  height: 125px;
+  background-color: var(--color-avatar);
+  border-radius: 50%;
+}
+
+#login h2,
+#login .enlaces,
+#login .inicio {
+  display: none;
+}
+
+#login .izq {
+  width: 100%;
+}
+
+.campo {
+  position: relative;
+  display: flex;
+  margin-bottom: 27px;
+}
+
+.icono {
+  width: 35px;
+  height: 32px;
+  background-repeat: no-repeat;
+}
+
+.correo {
+  background-image: url("../images/mail.svg");
+}
+
+.candado {
+  background-image: url("../images/lock.svg");
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  flex: 1;
+  box-sizing: border-box;
+  height: 32px;
+  padding: 0 10px;
+  background-color: var(--color-campo);
+  color: var(--color-texto-campo);
+  font-size: 15px;
+  border: none;
+}
+
+.campo label {
+  position: absolute;
+  left: 45px;
+  top: 0;
+  line-height: 32px;
+  font-size: 15px;
+  color: var(--color-texto-campo);
+  pointer-events: none;
+}
+
+.campo input:not(:placeholder-shown) + label {
+  display: none;
+}
+
+.campo input::placeholder {
+  color: transparent;
+}
+
+.opciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -12px 0 28px 0;
+  font-size: 8px;
+}
+
+.opciones input[type="checkbox"] {
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  margin: 0 7px 0 0;
+  vertical-align: middle;
+  background-color: var(--color-campo);
+  border-radius: 50%;
+}
+
+.opciones input[type="checkbox"]:checked {
+  background-color: var(--color-acento);
+}
+
+.opciones a::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 7px;
+  vertical-align: middle;
+  background-color: var(--color-campo);
+  border-radius: 50%;
+}
+
+a {
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-acento);
+}
+
+button {
+  width: 138px;
+  height: 31px;
+  background-image: linear-gradient(var(--color-acento), var(--color-acento-oscuro));
+  color: var(--color-texto);
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+button:hover {
+  background-image: none;
+  background-color: var(--color-texto);
+  color: var(--color-acento-oscuro);
+}
+
+#datos fieldset {
+  width: 270px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: var(--fondo-form);
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  text-align: left;
+}
+
+#datos legend {
+  margin: auto;
+  padding: 0 10px;
+  font-family: "Dancing Script", cursive;
+  font-size: 26px;
+  color: var(--color-acento);
+}
+
+#datos label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: "MuseoModerno", sans-serif;
+  font-size: 12px;
+  color: var(--color-texto-suave);
+}
+
+#datos input[type="text"],
+#datos input[type="email"] {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+#datos button {
+  display: block;
+  margin: 10px auto 0 auto;
+}
