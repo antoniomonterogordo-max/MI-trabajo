@@ -1,197 +1,153 @@
-@font-face {
-  font-family: "Open Sans";
-  font-style: normal;
-  font-weight: 400;
-  src:
-    local("Open Sans"),
-    url("../fonts/opensans.woff2") format("woff2"),
-    url("../fonts/opensans.woff") format("woff"),
-    url("../fonts/opensans.ttf") format("truetype");
-}
-
-:root {
-  --fondo-panel: #5f6b6b;
-  --color-lateral: #709191;
-  --color-texto: #333333;
-  --color-texto-claro: #e6eded;
-  --color-texto-suave: #aab4b4;
-  --color-campo: #ffffff;
-  --color-placeholder: #cdd8d8;
-  --color-acento: #ddcbc0;
-  --color-linea: #8a9494;
-  --color-avatar: #ffffff;
-}
-
 body {
-  background-image: url("../images/fondo.svg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-color: #cbc4c0;
-  color: var(--color-texto-claro);
-  font-family: "Open Sans", sans-serif;
-  text-align: left;
-  margin: 0;
-  padding: 190px 0 80px 0;
+    background-color: #2f3245;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 150px 0 80px 0;
 }
-
-
 
 #login fieldset {
-  display: flex;
-  flex-direction: row;
-  width: 710px;
-  margin: 0 auto 60px auto;
-  padding: 0;
-  background-color: var(--fondo-panel);
-  border: none;
-  border-radius: 8px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 270px;
+    margin: 0 auto 80px auto;
+    padding: 0;
+    border: none;
 }
 
-#login .izq {
-  box-sizing: border-box;
-  width: 252px;
-  margin: 25px 0 24px 24px;
-  padding: 35px 24px 39px 24px;
-  background-color: var(--color-lateral);
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+.der {
+    order: -1;
+    margin-bottom: 47px;
 }
 
-#login .der {
-  flex: 1;
-  padding: 55px 38px 0 38px;
-  text-align: center;
+.avatar {
+    width: 125px;
+    height: 125px;
+    background-color: #e2e2e2;
+    border-radius: 50%;
 }
 
-#login .avatar {
-  width: 78px;
-  height: 78px;
-  background-color: var(--color-avatar);
-  border: 2px solid #d9d9d9;
-  border-radius: 50%;
-  box-sizing: border-box;
+#login h2, .enlaces, .inicio {
+    display: none;
 }
 
-#login h2 {
-  margin: 12px 0 0 0;
-  padding-bottom: 6px;
-  font-size: 36px;
-  font-weight: normal;
-  color: #d6d6d6;
-  border-bottom: 1px solid var(--color-linea);
-}
-
-#login .enlaces {
-  padding: 8px 0 6px 0;
-  font-size: 11px;
-  line-height: 15px;
-  color: var(--color-texto-suave);
-  border-bottom: 1px solid var(--color-linea);
-}
-
-#login .inicio {
-  display: block;
-  margin-top: 6px;
-  font-size: 11px;
-}
-
-#login .opciones {
-  display: none;
+.izq {
+    width: 100%;
 }
 
 .campo {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 12px;
+    position: relative;
+    display: flex;
+    margin-bottom: 27px;
 }
 
 .icono {
-  display: none;
+    width: 35px;
+    height: 32px;
+    background-repeat: no-repeat;
+}
+
+.correo {
+    background-image: url("../images/mail.svg");
+}
+
+.candado {
+    background-image: url("../images/lock.svg");
+}
+
+input[type="text"], input[type="password"], input[type="email"] {
+    flex: 1;
+    box-sizing: border-box;
+    height: 32px;
+    padding: 0 10px;
+    border: none;
+    font-size: 15px;
 }
 
 .campo label {
-  order: -1;
-  margin-bottom: 3px;
-  font-size: 15px;
-  color: var(--color-texto-claro);
+    position: absolute;
+    left: 45px;
+    top: 0;
+    line-height: 32px;
+    color: #333;
+    pointer-events: none;
 }
 
-input[type="text"],
-input[type="password"],
-input[type="email"] {
-  box-sizing: border-box;
-  width: 100%;
-  height: 32px;
-  padding: 0 8px;
-  background-color: var(--color-campo);
-  color: var(--color-texto);
-  font-size: 14px;
-  border: none;
-  border-radius: 2px;
+.campo input:not(:placeholder-shown) + label {
+    display: none;
 }
 
 .campo input::placeholder {
-  color: var(--color-placeholder);
+    color: transparent;
+}
+
+.opciones {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    font-size: 8px;
 }
 
 a {
-  color: var(--color-texto-suave);
-  text-decoration: none;
+    color: white;
+    text-decoration: none;
 }
 
 a:hover {
-  color: var(--color-campo);
+    color: #f6b845;
 }
 
 button {
-  width: 100%;
-  height: 32px;
-  margin-top: 3px;
-  background-color: var(--color-acento);
-  color: var(--color-texto);
-  font-family: "Open Sans", sans-serif;
-  font-size: 14px;
-  border: none;
-  border-radius: 2px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-  cursor: pointer;
+    width: 138px;
+    height: 31px;
+    background-image: linear-gradient(#f6b845, #e89a1a);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
 button:hover {
-  background-color: var(--color-campo);
+    background-image: none;
+    background-color: white;
+    color: #e89a1a;
 }
 
 #datos fieldset {
-  width: 710px;
-  margin: 0 auto;
-  padding: 20px 28px 28px 28px;
-  box-sizing: border-box;
-  background-color: var(--fondo-panel);
-  border: none;
-  border-radius: 8px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+    width: 270px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #272a3b;
+    border: 1px solid #4a4f66;
+    border-radius: 6px;
+    text-align: left;
 }
 
 #datos legend {
-  margin: 0 auto 0 0;
-  padding: 4px 16px;
-  background-color: var(--color-lateral);
-  font-family: "Dancing Script", cursive;
-  font-size: 24px;
+    margin: auto;
+    padding: 0 10px;
+    font-family: "Dancing Script", cursive;
+    font-size: 26px;
+    color: #f6b845;
 }
 
 #datos label {
-  display: block;
-  margin-bottom: 3px;
-  font-family: "MuseoModerno", sans-serif;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--color-texto-claro);
+    display: block;
+    margin-bottom: 4px;
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 12px;
+    color: #c9ccd8;
 }
 
-#datos input[type="text"],
-#datos input[type="email"] {
-  margin-bottom: 14px;
+#datos input {
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+#datos button {
+    display: block;
+    margin: 10px auto 0 auto;
 }
