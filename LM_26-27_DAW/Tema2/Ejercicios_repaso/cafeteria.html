@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="estiloscafeteria.css">
+        <title>Cafeteria</title>
+    </head>
+    <body>
+        <header>
+            <h1>
+                Esta es nuestra cafetería
+            </h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="">Inicio</a></li>
+                <li><a href="">Carta</a></li>
+                <li><a href="">Contacto</a></li>
+            </ul>
+        </nav>
+        <main>
+            <strong>Esta es una imagen de un equipo</strong>
+            <img src="/actividad_03/images/escudo.jpg" alt="logo del Granada">
+
+            <form action="#" name="Datos" method="post">
+                <fieldset>
+                    <label for="texto">Nombre</label>
+                    <input type="text" name="nombre" id="nombre" required>
+
+
+                    <label for="mail">Correo</label>
+                    <input type="email" name="correo" id="correo" required>
+
+
+                    <label for="fecha">Fecha</label>
+                    <input type="date" name="fecha" id="fecha">
+
+                    <label for="personas">Personas</label>
+                    <select name="personas" id="personas">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+
+                    <p>Zona:</p>
+
+                    <input type="radio" name="zona" id="interior" value="interior" checked>
+                    <label for="interior">Interior</label>
+
+                    <input type="radio" name="zona" id="terraza" value="terraza">
+                    <label for="terraza">Terraza</label>
+
+                    <textarea name="Comentario" id="Comentarios">Comentarios</textarea>
+
+                    <button type="submit">Enviar</button>
+
+                </fieldset>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; El Rincón</p>
+        </footer>
+    </body>
+</html>

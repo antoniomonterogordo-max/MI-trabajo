@@ -1,0 +1,20 @@
+.escudo{
+    float: right;
+  margin: 0 0 10px 20px;
+  width: 150px;
+  text-align: center;
+}
+.fondo{
+    background-image:"/actividad_03/images/atardecer.jpg";
+}
+.cabecera{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}

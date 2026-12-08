@@ -1,0 +1,16 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: lightgray;
+    text-align: center;
+}
+#tabla{
+    border-collapse: collapse;
+    padding: 5px;
+    border: 2px solid black;
+}
+caption{
+    background-color: burlywood;
+}
+footer{
+    text-align: center;
+}

@@ -1,0 +1,44 @@
+.tabla{
+    margin: auto;
+    text-align: center;
+    width: 70%;
+    height: 80%;
+    border: 2px solid #000000;
+    padding: 10px;
+    background-color: grey;
+}
+body{
+    background-image: url("/actividad_03/images/luisin_amaterasu-halloween-10541885_1920.png");
+    background-size:auto;
+    background-size: cover;  
+}
+h1{
+    background-color: red;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    line-height: 50px;
+}
+hr{
+    border-color: black;
+    width:auto;
+}
+.td{
+    border: 2px, solid, black;
+    text-align: center;
+}
+ul {
+    padding: 0;
+  margin: 0;
+  list-style-position: inside;
+
+}
+table{
+    width: 60%;
+  margin: 0 auto;
+}
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+}
